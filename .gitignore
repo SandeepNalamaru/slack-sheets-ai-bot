@@ -1,0 +1,7 @@
+# Never commit keys or tokens. They belong in Apps Script -> Project Settings -> Script Properties.
+.env
+*.key
+*secret*
+node_modules/
+.DS_Store
+Thumbs.db

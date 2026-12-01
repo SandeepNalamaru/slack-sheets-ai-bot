@@ -1,0 +1,26 @@
+{
+  "display_information": {
+    "name": "inventory",
+    "description": "Logs chemical and consumable orders to the inventory sheet"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "inventory",
+      "always_online": true
+    }
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": ["app_mentions:read", "chat:write", "users:read"]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "request_url": "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE",
+      "bot_events": ["app_mention"]
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}
